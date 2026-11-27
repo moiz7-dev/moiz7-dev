@@ -21,7 +21,7 @@
 
 Full-stack developer with **5+ years** shipping production web apps end-to-end: **React/Next.js** frontends, **Node.js/Firebase** backends, and **OpenAI-powered** features. I design, build, and publish my own products too, including **two Android apps**, owning everything from architecture to release.
 
-- 🏢 **Sr. Full Stack Developer at [Kimp](https://kimp.xyz)** (Oct 2024 - Present), building a design-services SaaS platform
+- 🏢 **Sr. Full Stack Developer at [Kimp](https://kimp.xyz)** (Oct 2024 - Nov 2026), where I worked on a design-services SaaS platform
 - 🤖 Integrating **OpenAI (ChatGPT) APIs** into production features, from prompt design through UI delivery
 - 🎨 Turning Figma designs into pixel-perfect, accessible React/Tailwind interfaces with **physics-based animation (Matter.js)**
 - 🚀 Obsessed with **performance, accessibility, and UI craft**, with Lighthouse audits and Playwright visual regression
@@ -31,10 +31,10 @@ Full-stack developer with **5+ years** shipping production web apps end-to-end: 
 
 ## 🚀 Independent Products
 
-### 📱 PhotoRevive AI & UriScan AI
+### 📱 Pevi AI & UriScan AI
 **Published Android Apps**
 
-Built and published end-to-end. **PhotoRevive AI** handles AI photo enhancement (unblur, restoration, colorization, upscaling). **UriScan AI** does camera-based hydration tracking. Both use a freemium monetization model.
+Built and published end-to-end. **Pevi AI** handles AI photo enhancement (unblur, restoration, colorization, upscaling). **UriScan AI** does camera-based hydration tracking. Both use a freemium monetization model.
 
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Google Play](https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white)
@@ -44,12 +44,12 @@ Built and published end-to-end. **PhotoRevive AI** handles AI photo enhancement 
 
 ## 💼 Experience
 
-### 🟣 Sr. Full Stack Developer · [Kimp](https://kimp.xyz) · *Oct 2024 - Present*
+### 🟣 Sr. Full Stack Developer · [Kimp](https://kimp.xyz) · *Oct 2024 - Nov 2026*
 
-- Own end-to-end feature delivery for a design-services SaaS platform, covering Firestore data models, Cloud Functions, and security rules alongside the React/Next.js frontend
+- Owned end-to-end feature delivery for a design-services SaaS platform, covering Firestore data models, Cloud Functions, and security rules alongside the React/Next.js frontend
 - Integrated the **OpenAI API** into a production feature that generates personalized recommendations
-- Convert Figma designs into pixel-perfect, accessible React/Tailwind UIs, including physics-based interactions with **Matter.js**
-- Built and maintain Node.js API routes and third-party integrations, and manage Vercel deployment and CI/CD
+- Converted Figma designs into pixel-perfect, accessible React/Tailwind UIs, including physics-based interactions with **Matter.js**
+- Built and maintained Node.js API routes and third-party integrations, and managed Vercel deployment and CI/CD
 - Shipped dashboards (Apex Charts), theme systems, and form-validation architecture reused across multiple product areas
 - **Notable projects:** [ExamHero CELPIP Platform](https://celpip.examhero.ca) (Firestore schema + OpenAI-driven personalized study roadmap) · [Buy.ca](https://buy.ca) (Mortgage Calculator + MongoDB-backed APIs) · Repliers Customer Portal (dashboards + backend API integration)
 
@@ -97,19 +97,6 @@ Built and published end-to-end. **PhotoRevive AI** handles AI photo enhancement 
 ![Ant Design](https://img.shields.io/badge/Ant%20Design-0170FE?style=for-the-badge&logo=antdesign&logoColor=white)
 ![Matter.js](https://img.shields.io/badge/Matter.js-4B5562?style=for-the-badge&logoColor=white)
 ![Agile](https://img.shields.io/badge/Agile%2FScrum-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=moiz7-dev&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moiz7-dev&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com/?user=moiz7-dev&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak" />
 
 </div>
 
